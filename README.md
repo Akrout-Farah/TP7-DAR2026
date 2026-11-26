@@ -5,9 +5,9 @@
 Solution de messagerie JMS avec ActiveMQ en Java : broker embarqué,
 producteur et consommateur sur un Topic.
 
-## Structure
+### Structure du projet
 
-[`stru.png`](images/stru.png)
+![Structure du projet](images/stru.png)
 
 - `EmbededActiveMQ` : démarre le broker sur `tcp://0.0.0.0:61616`. C'est la
   classe `BrokerStarter` mentionnée à l'étape 5 de l'énoncé.
@@ -27,8 +27,18 @@ conserve pas les messages.
 
 ## Résultat
 
-- [`broker.png`](images/broker.png) : console après le démarrage du broker ;
-- [`consumer.png`](images/consumer.png) : console du consommateur en attente ;
-- [`producer.png`](images/producer.png) : console après l'envoi du message ;
-- [`console-consumer.png`](images/console-consumer.png) : console avec
-  `Message reçu : Hello World! From: Farah Akrout`.
+### Démarrage du broker
+
+![Console du broker](images/broker.png)
+
+### Consommateur en attente
+
+![Console du consommateur en attente](images/consumer.png)
+
+### Envoi du message par le producteur
+
+![Console du producteur](images/producer.png)
+
+### Message reçu par le consommateur
+
+![Message reçu](images/console-consumer.png)
