@@ -1,0 +1,4 @@
+jms\JMSProducer.class
+jms\EmbededActiveMQ.class
+jms\JMSConsumer.class
+jms\JMSConsumer$1.class
